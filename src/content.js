@@ -7,7 +7,7 @@ export const info = {
   ],
   accounts: [
     { icon: faInstagram, url: 'https://www.instagram.com/masonchan_/', id: 'ig' },
-    { icon: faLinkedinIn, url: 'https://www.linkedin.com/in/mason-chan-scott/', id: 'in' },
+    { icon: faLinkedinIn, url: 'https://www.linkedin.com/in/mscott2757/', id: 'in' },
   ]
 }
 
