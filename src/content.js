@@ -2,7 +2,7 @@ import { faInstagram, faLinkedinIn } from '@fortawesome/free-brands-svg-icons';
 
 export const info = {
   links: [
-    { name: 'photo',  url: 'https://photo.masonchan.co' },
+    { name: 'photo',  url: 'https://photo.masoncscott.com' },
     { name: 'code',   url: 'https://github.com/mscott2757' },
   ],
   accounts: [
